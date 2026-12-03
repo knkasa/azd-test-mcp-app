@@ -9,3 +9,5 @@ Run as,
 ```
 pwsh -NoProfile -File ./scripts/deploy.ps1 -ConfigFile ./config/deploy.json -Username 'admin' -Password 'xxxxxxxx'
 ```
+
+(AI Search is deployed and ready to be used, but not used in this app.)
