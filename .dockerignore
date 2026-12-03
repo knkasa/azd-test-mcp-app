@@ -1,0 +1,17 @@
+**
+!.dockerignore
+!apps/
+apps/*
+!apps/backend/
+apps/backend/*
+!apps/backend/Dockerfile.preview
+!apps/backend/requirements.txt
+!apps/backend/src/
+!apps/backend/src/**
+!sample-data/
+sample-data/*
+!sample-data/services.csv
+**/__pycache__/
+**/*.pyc
+**/.env*
+apps/backend/src/README.md
