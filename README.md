@@ -3,7 +3,7 @@ Need Node.js=22.13, Python=3.12, PowerShell>=7.0.
 
 Run **setup-local.ps1** to install local dependency.
 
-Login to AZ CLI. ``` az login ``` and ``` azd config set auth.useAzCliAuth true ```
+Login to AZ CLI. `az login` and `azd config set auth.useAzCliAuth true`
 
 Run as,
 ```
